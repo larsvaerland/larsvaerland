@@ -1,67 +1,54 @@
 # Hi, I'm Lars
 
-Digital delivery, service improvement, change management, and product/service ownership.
+Product and service owner in digital delivery. I make services, systems and
+people fit together, and turn messy manual work into clear ownership and
+workflows that hold up in daily operations.
 
-Work focus: improving how organization, technology, services, and people fit together — turning fragmented manual processes into clearer ownership, practical workflows, and change that holds up in daily operations.
+## What I'm building
 
-
-## What I do
-
-- Improve real workflows, not just documentation around them
-- Turn complexity into usable structure and decision support
-- Translate between business, operations, technical teams, leaders, and users
-- Build traceable processes with clear ownership and follow-through
-- Use AI pragmatically as a workflow tool
-
-
-## Current public project
-
-**JobPipe** is a local-first job-search intelligence system built to reduce cognitive noise.
-
-It turns scattered leads, vague fit signals, and follow-up uncertainty into structured data, explicit decisions, and traceable workflows. The point is not to automate more activity. The point is to reduce noise, keep fewer loose threads open, and make better decisions.
-
-
-## System map
+**JobSane** is a job-search assistant for Norway. It pulls listings from NAV
+and FINN, ranks them against your profile, and helps you write a CV and cover
+letter in your own voice.
 
 ```mermaid
 flowchart LR
-    A[Scattered leads] --> B[JobPipe]
-    B --> C[Structured data]
-    B --> D[Explicit decisions]
-    B --> E[Traceable follow-up]
-    C --> F[Less cognitive noise]
-    D --> F
-    E --> F
+    F[Job feeds<br/>NAV and FINN] --> T[Triage<br/>rules and scores in code]
+    P[Your profile<br/>and writing rules] --> T
+    T --> S[Shortlist<br/>you decide]
+    S --> W[CV and cover letter<br/>in your own voice]
+    P --> W
+    W --> R[Reactive Resume<br/>edit and render]
+    R --> K[Tracking<br/>status from your inbox]
+    A[Your AI assistant via MCP<br/>or built-in agents] -.-> T
+    A -.-> W
 ```
 
-JobPipe is a single-user OSS project in active hardening, not a launched SaaS product.
+I run it as a product: I own the plan, the acceptance criteria and the
+decisions. A team of AI coding agents builds, tests and reviews under rules I
+set, and every merge to main is mine. In development.
 
+## What I do
 
-## Related workflow tooling
+- Improve real workflows, not just the documentation around them
+- Turn complexity into usable structure and decision support
+- Translate between business, operations, technical teams, leaders and users
+- Build traceable processes with clear ownership and follow-through
+- Use AI pragmatically as a workflow tool
 
-JobPipe is the public data and decision layer in a small personal workflow system. Around it, I use **JobSane** for CrewAI-powered application workflow automation, and **JobVibe** for development support, GitHub workflow, and project management.
+## Background
 
-The system also integrates with external MIT-licensed tools such as JobSync and React Resume where they fit the workflow.
-
-
-## Background signals
-
-- 7 years as IT and E-commerce Advisor, product owner, and project lead in European digital operations across 12 countries
-- Cross-functional consulting experience with CRM, martech, customer data, and digital customer experience
-- Executive Master of Management at Handelshøyskolen BI, completing in June 2026, focused on strategic business development, innovation, market strategy, and change management
+- 7 years as IT and e-commerce advisor, product owner and project lead in
+  European digital operations across 12 countries
+- Consulting across CRM, martech, customer data and digital customer experience
+- Master of Management, BI Norwegian Business School (completed June 2026):
+  strategic business development and innovation, market strategy, change management
 - Norwegian native speaker, fluent English
 
+## Looking for
 
-## Direction
+My next role where digital delivery, service improvement, product or service
+ownership, workflow design and structured change meet. Titles such as Product
+Owner, Service Owner, Change Manager, Digitalization Lead, Digital Project
+Manager, Senior Advisor, Platform Owner, Program Manager or Domain Lead.
 
-**Next:**
-Looking for my next role where digital delivery, service improvement, product/service ownership, workflow design, digital transformation, and structured change meet.
-
-**Best fit:**
-Work where services, systems, people, and decisions need to fit together better — especially across business, operations, technical teams, leadership, and users.
-
-**What:**
-Relevant titles may include Product Owner, Service Owner, Change Manager, Digitalization Lead, Digital Project Manager, Senior Advisor, Platform Owner, Program Manager, or Domain Lead.
-
-**Where:**
-Based in Arendal, Norway, and open to relevant opportunities across Southern Norway, Oslo, and elsewhere in Norway. Location is flexible where the role is a strong fit.
+Based in Arendal, Norway. Open to Southern Norway, Oslo and elsewhere in Norway.
